@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gloed kaarsenwarmer</title>
 <meta name="claude:search" content="Webwinkel voor één product in het Nederlands, Frans en Engels: een kaarsenwarmer lamp die een geurkaars van bovenaf smelt, in zand, zwart en donkerblauw. De site opent in het donker; bij de eerste scroll gaat het lampje zacht aan, daarna wisselt de lamp vloeiend van kleur. Verder fotogalerij, kleurkeuze, winkelmandje, uitleg, specificaties en veelgestelde vragen in warme zand- en espressotinten.">
+<meta name="description" content="Gloed kaarsenwarmer lamp: smelt je geurkaars met warm licht in plaats van een vlam. In zand, zwart en donkerblauw.">
+<meta name="theme-color" content="#f3e2d1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2715%27 fill=%27%231b130d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23e07a26%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -221,6 +224,35 @@ body.night .lang button[aria-pressed=true]{background:#e9dccb;color:#1b130d}
 .swb[aria-checked=true]{box-shadow:0 0 0 3px var(--sand),0 0 0 5px var(--ink)}
 .opt b{color:var(--ink);font-weight:500}
 .item+.item{margin-top:18px}
+
+/* polish */
+@media(prefers-reduced-motion:reduce){.hint:not(.in),.colors:not(.in),.copy:not(.in){opacity:0;visibility:hidden}.hint,.colors,.copy{transition:opacity .3s,visibility .3s}}
+h1,h2,h3,.hint b,.colors b{text-wrap:balance}
+p,dd,summary,.perks span{text-wrap:pretty}
+.price .pv{font-size:inherit;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.pv,.qty output,.sum,#count,.cta p{font-variant-numeric:tabular-nums}
+.logo,.logo i,.lang,.lang button,.cartbtn,.cartbtn b{flex:none}
+.cartbtn{transition:background .2s,border-color .2s}
+.cartbtn:hover{background:#2a1d130d}
+body.night .cartbtn:hover{background:#e9dccb14}
+.add:hover{background:#140d08}
+.thumbs button:hover{opacity:.9}
+.swb:hover{box-shadow:0 0 0 3px var(--sand),0 0 0 4px var(--soft)}
+.swb:focus-visible{border-radius:50%}
+.sw button:hover{border-color:#2a1d1366;background:#fffaf3}
+.qty button{border-radius:99px;transition:background .2s}
+.qty button:hover{background:#2a1d130d}
+.add.done{color:#1b130d}
+:root{--bag:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1.2 12H6.2z'/%3E%3Cpath d='M9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E")}
+@media(max-width:520px){
+ .nav .in{gap:10px}
+ .cartbtn{padding:0 10px 0 12px;gap:6px}
+ .cartbtn>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .cartbtn::before{content:"";width:20px;height:20px;background:currentColor;-webkit-mask:var(--bag) center/contain no-repeat;mask:var(--bag) center/contain no-repeat}
+ .lang button{min-width:36px;height:36px}
+ .buy .row .add{flex-basis:150px}
+ .sw{gap:8px}.sw button{padding:0 12px 0 6px;font-size:14px;gap:6px}.sw .dotc{width:22px;height:22px}
+}
 </style>
 </head>
 <body class="night">
@@ -410,7 +442,7 @@ const T={
 nl:{menu:'Hoofdmenu',lang:'Taal',intro:'Introductie',nShop:'Shop',nHow:'Zo werkt het',nSpecs:'Specificaties',nFaq:'Vragen',nCart:'Mandje',cartOpen:'Winkelmandje openen',
  hint1:'Scroll om het licht aan te doen',hint2:'en ontdek de lamp',skip:'Naar de winkel',
  avail:'Ook verkrijgbaar in zwart en donkerblauw',cSand:'Zand',cBlack:'Zwart',cNavy:'Donkerblauw',
- h1:'Gloed kaarsenwarmer lamp',heroP:'Smelt je geurkaars met warm licht in plaats van een vlam. {p}',view:'Bekijk de lamp',add:'In winkelmandje',added:'Toegevoegd',
+ desc:'Gloed kaarsenwarmer lamp: smelt je geurkaars met warm licht in plaats van een vlam. In zand, zwart en donkerblauw.',h1:'Gloed kaarsenwarmer lamp',heroP:'Smelt je geurkaars met warm licht in plaats van een vlam. {p}',view:'Bekijk de lamp',add:'In winkelmandje',added:'Toegevoegd',
  photos:"Productfoto's, gebruik de pijltjestoetsen",photo:'Foto',alt1:'Gloed kaarsenwarmer lamp in {c}, aan, met een geurkaars onder de kap',alt2:'De lamp aan naast een bed met een gebreide plaid',alt3:'De lamp op een houten dressoir met een vaas droogbloemen',alt4:'Close-up van de kap die de geurkaars van bovenaf verwarmt',altSpecs:'De kap van de lamp boven een smeltende geurkaars',
  kick:'Kaarsenwarmer lamp',vat:'incl. btw',lead:'Een lamp die je geurkaars van bovenaf laat smelten. Geen vlam en geen roet: alleen zacht, warm licht en een geur die zich rustig door de kamer verspreidt.',
  colorLbl:'Kleur',colorOpt:'Kleur:',qty:'Aantal',less:'Eén minder',more:'Eén meer',
@@ -428,7 +460,7 @@ nl:{menu:'Hoofdmenu',lang:'Taal',intro:'Introductie',nShop:'Shop',nHow:'Zo werkt
 fr:{menu:'Menu principal',lang:'Langue',intro:'Introduction',nShop:'Boutique',nHow:'Fonctionnement',nSpecs:'Caractéristiques',nFaq:'Questions',nCart:'Panier',cartOpen:'Ouvrir le panier',
  hint1:'Faites défiler pour allumer la lumière',hint2:'et découvrez la lampe',skip:'Aller à la boutique',
  avail:'Aussi disponible en noir et bleu nuit',cSand:'Sable',cBlack:'Noir',cNavy:'Bleu nuit',
- h1:'Lampe chauffe-bougie Gloed',heroP:'Faites fondre votre bougie parfumée grâce à une lumière chaude, sans flamme. {p}',view:'Découvrir la lampe',add:'Ajouter au panier',added:'Ajouté',
+ desc:'Lampe chauffe-bougie Gloed : faites fondre votre bougie parfumée grâce à une lumière chaude, sans flamme. En sable, noir et bleu nuit.',h1:'Lampe chauffe-bougie Gloed',heroP:'Faites fondre votre bougie parfumée grâce à une lumière chaude, sans flamme. {p}',view:'Découvrir la lampe',add:'Ajouter au panier',added:'Ajouté',
  photos:'Photos du produit, utilisez les flèches du clavier',photo:'Photo',alt1:'Lampe chauffe-bougie Gloed coloris {c}, allumée, avec une bougie parfumée sous l’abat-jour',alt2:'La lampe allumée près d’un lit avec un plaid en tricot',alt3:'La lampe sur une commode en bois avec un vase de fleurs séchées',alt4:'Gros plan de l’abat-jour qui chauffe la bougie par le dessus',altSpecs:'L’abat-jour de la lampe au-dessus d’une bougie qui fond',
  kick:'Lampe chauffe-bougie',vat:'TTC',lead:'Une lampe qui fait fondre votre bougie parfumée par le dessus. Ni flamme ni suie : seulement une lumière douce et chaude, et un parfum qui se diffuse tranquillement dans la pièce.',
  colorLbl:'Couleur',colorOpt:'Couleur :',qty:'Quantité',less:'Un de moins',more:'Un de plus',
@@ -446,7 +478,7 @@ fr:{menu:'Menu principal',lang:'Langue',intro:'Introduction',nShop:'Boutique',nH
 en:{menu:'Main menu',lang:'Language',intro:'Introduction',nShop:'Shop',nHow:'How it works',nSpecs:'Specifications',nFaq:'FAQ',nCart:'Cart',cartOpen:'Open cart',
  hint1:'Scroll to turn on the light',hint2:'and discover the lamp',skip:'Go to the shop',
  avail:'Also available in black and midnight blue',cSand:'Sand',cBlack:'Black',cNavy:'Midnight blue',
- h1:'Gloed candle warmer lamp',heroP:'Melt your scented candle with warm light instead of a flame. {p}',view:'View the lamp',add:'Add to cart',added:'Added',
+ desc:'Gloed candle warmer lamp: melt your scented candle with warm light instead of a flame. In sand, black and midnight blue.',h1:'Gloed candle warmer lamp',heroP:'Melt your scented candle with warm light instead of a flame. {p}',view:'View the lamp',add:'Add to cart',added:'Added',
  photos:'Product photos, use the arrow keys',photo:'Photo',alt1:'Gloed candle warmer lamp in {c}, switched on, with a scented candle under the shade',alt2:'The lamp switched on next to a bed with a knitted throw',alt3:'The lamp on a wooden sideboard with a vase of dried flowers',alt4:'Close-up of the shade warming the candle from above',altSpecs:'The lamp’s shade above a melting scented candle',
  kick:'Candle warmer lamp',vat:'incl. VAT',lead:'A lamp that melts your scented candle from above. No flame and no soot: just soft, warm light and a scent that drifts gently through the room.',
  colorLbl:'Colour',colorOpt:'Colour:',qty:'Quantity',less:'One less',more:'One more',
@@ -731,6 +763,8 @@ function applyLang(l,animate){
   });
   $$('[data-ta]').forEach(el=>{const[a,k]=el.dataset.ta.split(':');el.setAttribute(a,fill(t(k)))});
   thumbs.forEach((b,i)=>b.setAttribute('aria-label',t('photo')+' '+(i+1)));
+  $$('#swatches .swb').forEach(b=>{const n=t(CKEY[b.dataset.c]);b.setAttribute('aria-label',n);b.title=n});
+  document.querySelector('meta[name=description]').content=t('desc');
   $('#price').textContent=money(PRICE);
   const dl=$('#dl');
   dl.innerHTML=t('specs').map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
